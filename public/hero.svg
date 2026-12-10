@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 470">
+<rect width="560" height="470" rx="28" fill="#f9ebd6"/>
+<circle cx="436" cy="94" r="53" fill="#f3c767"/>
+<path d="M0 336Q110 211 270 339T560 295V470H0Z" fill="#c2d6ae"/>
+<path d="M0 409Q143 289 308 399T560 357V470H0Z" fill="#a1bca0"/>
+<path d="M117 239 273 105 429 239 410 258 273 144 136 258Z" fill="#27594e"/>
+<path d="M144 244 273 136 402 244V392H144Z" fill="#fffaf1"/>
+<rect x="236" y="294" width="74" height="98" rx="37" fill="#d98b69"/>
+<rect x="167" y="265" width="48" height="48" rx="8" fill="#e9b34c"/>
+<rect x="331" y="265" width="48" height="48" rx="8" fill="#e9b34c"/>
+<path d="M191 267v44m-22-22h44m142-22v44m-22-22h44" stroke="#fffaf1" stroke-width="4"/>
+<circle cx="273" cy="218" r="24" fill="#c9d8b9"/>
+<path d="M269 220c-15-11-22 10 4 23 24-13 18-34 4-23l-4 4z" fill="#27594e" transform="translate(0 -9) scale(1 .99)"/>
+<path d="M74 393v-90m0 40q-37-2-35-34 35-2 35 34m0 15q34-34 47-19-6 34-47 35" fill="none" stroke="#27594e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M470 397v-83m0 42q-32-4-36-30 32-8 36 30m0 12q31-34 46-16-5 29-46 32" fill="none" stroke="#27594e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#db855d"><circle cx="70" cy="286" r="8"/><circle cx="91" cy="296" r="8"/><circle cx="58" cy="302" r="8"/><circle cx="484" cy="297" r="8"/></g>
+<path d="M85 97h65m-32-32v64" stroke="#d98b69" stroke-width="4" stroke-linecap="round"/>
+<path d="M360 57h36m-18-18v36" stroke="#27594e" stroke-width="3" stroke-linecap="round"/>
+<text x="280" y="441" text-anchor="middle" fill="#27594e" font-family="Georgia,serif" font-size="21" font-style="italic">Every little day matters.</text>
+</svg>
